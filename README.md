@@ -8,6 +8,7 @@
   * **Maven**
   * **PostgreSQL**
   * **Flyway**
+  * **Lombok**
 
 -----
 
