@@ -20,7 +20,7 @@ services:
       SPRING_DATASOURCE_USERNAME: testuser
       SPRING_DATASOURCE_PASSWORD: secret
       JWT_SECRET: 1PZQHJRdkeyTPBBU6OWzipb9ZKWuXllqDYMq8iQilmg=
-      JWT_EXPIRATION_MS: 36000
+      JWT_EXPIRATION_MS: 360000
       INTERNAL_TOKEN: myinternaltoken
     ports:
       - "8080:8080"
